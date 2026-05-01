@@ -1,0 +1,159 @@
+# ReActiv8 US Q1 2026 — sample data extracted from the source PDF.
+# Validates schema works for clients with the "Active Cases / Implanted / Pipeline / ROI" format.
+
+client:
+  name: "ReActiv8 US"
+  logo_url: ""
+  primary_color: ""
+
+report:
+  quarter_label: "Q1 2026"
+  region_suffix: "US"
+  date_range: "January 1 - March 31, 2026"
+
+metrics:
+  quarter:
+    sign_ups:          { count: 28, pct: null }
+    convos_initiated:  { count: 22, pct: 79 }
+    convos_completed:  { count: 20, pct: 91 }
+    surveys_completed: { count: 16, pct: 80 }
+    ready_next:        { count: 14, pct: 88 }
+  all_time:
+    sign_ups:          { count: 624, pct: null }
+    convos_initiated:  { count: 460, pct: 74 }
+    convos_completed:  { count: 367, pct: 80 }
+    surveys_completed: { count: 218, pct: 59 }
+    ready_next:        { count: 187, pct: 86 }
+
+  mom:
+    - month_name: January
+      sign_ups:          { count: 7, pct: null }
+      convos_initiated:  { count: 7, pct: 100 }
+      convos_completed:  { count: 7, pct: 100 }
+      surveys_completed: { count: 7, pct: 100 }
+      ready_next:        { count: 7, pct: 100 }
+    - month_name: February
+      sign_ups:          { count: 11, pct: null }
+      convos_initiated:  { count: 9, pct: 82 }
+      convos_completed:  { count: 8, pct: 89 }
+      surveys_completed: { count: 5, pct: 63 }
+      ready_next:        { count: 4, pct: 80 }
+    - month_name: March
+      sign_ups:          { count: 10, pct: null }
+      convos_initiated:  { count: 6, pct: 60 }
+      convos_completed:  { count: 5, pct: 83 }
+      surveys_completed: { count: 4, pct: 80 }
+      ready_next:        { count: 3, pct: 75 }
+
+  recap:
+    - quarter_label: "Q1 2025"
+      sign_ups: { count: 38 }
+      convos_initiated:  { count: 30, pct: 79 }
+      convos_completed:  { count: 25, pct: 83 }
+      surveys_completed: { count: 20, pct: 80 }
+      ready_next:        { count: 16, pct: 80 }
+    - quarter_label: "Q2 2025"
+      sign_ups: { count: 48 }
+      convos_initiated:  { count: 42, pct: 88 }
+      convos_completed:  { count: 36, pct: 86 }
+      surveys_completed: { count: 28, pct: 78 }
+      ready_next:        { count: 26, pct: 93 }
+    - quarter_label: "Q3 2025"
+      sign_ups: { count: 41 }
+      convos_initiated:  { count: 35, pct: 85 }
+      convos_completed:  { count: 29, pct: 83 }
+      surveys_completed: { count: 26, pct: 90 }
+      ready_next:        { count: 25, pct: 88 }
+    - quarter_label: "Q4 2025"
+      sign_ups: { count: 29 }
+      convos_initiated:  { count: 22, pct: 76 }
+      convos_completed:  { count: 20, pct: 91 }
+      surveys_completed: { count: 19, pct: 95 }
+      ready_next:        { count: 16, pct: 84 }
+    - quarter_label: "Q1 2026"
+      sign_ups: { count: 28 }
+      convos_initiated:  { count: 22, pct: 79 }
+      convos_completed:  { count: 20, pct: 91 }
+      surveys_completed: { count: 16, pct: 80 }
+      ready_next:        { count: 14, pct: 88 }
+
+notable:
+  general:
+    landing_page_conversion_pct: 13
+    web_traffic_collateral_pct: 15
+    ready_next_pct: 84
+  signups:
+    no_procedure_pct: 70
+    no_implant_pct: 100
+    spoke_with_doctor_pct: 82
+  feedback:
+    - pct: 74
+      description: "of mentees indicated that the mentor increased their motivation for treatment"
+    - pct: 73
+      description: "of mentees would recommend the program to others"
+    - pct: 78
+      description: "of mentees said the mentor made them feel connected to others with the condition"
+  mentor:
+    active_count: 24
+    total_conversations: 437
+    total_messages: 5018
+    satisfaction_rating: 4.6
+
+geographic:
+  total_states: 15
+  signups_by_state:
+    CA: 1, GA: 1, IA: 5, IL: 1, IN: 1, LA: 3, MA: 1, NC: 1, ND: 4, NE: 1,
+    NY: 1, OH: 3, PA: 1, TX: 5, VA: 1
+
+roi:
+  format: active_cases                    # ReActiv8 uses this format
+  active_cases: 10
+  implanted: 8
+  pipeline: 2
+  total_revenue: 110000
+  per_case_label: "(~$11k per case)"
+
+performance_summary:
+  body: |
+    Q1 sign-ups declined quarter-over-quarter, but funnel health remained strong, indicating
+    that lower volume was driven by top-of-funnel exposure rather than a drop in
+    engagement or conversion quality.
+
+    We're consistently capturing the right audience, with 93% of mentees not yet having
+    received the implant and 84% not having their procedure scheduled at the time of
+    sign-up. Importantly, 89% of those patients had already spoken with their doctor,
+    confirming that we're engaging individuals at a critical point in their decision-making
+    journey.
+
+    Motivation and connection remain key strengths of the program. 79% of mentees
+    indicated that their mentor increased their motivation for treatment, and 72% said their
+    mentor helped them feel connected to others with the condition.
+
+    From an outcomes perspective, this engagement is translating into measurable impact.
+    In Q1, the program supported 10 active cases, with 8 patients successfully implanted,
+    generating approximately $110,000 in ROI (~$11K per case), with additional patients still
+    moving through the insurance pipeline.
+
+    Overall, this reinforces that the program continues to reach patients at the most pivotal
+    moment, during their decision-making phase, helping them build confidence, become
+    ready for implant, and realize real downstream value.
+  quotes: []
+
+next_steps:
+  intro: |
+    These Q1 initiatives focus on reactivating top-of-funnel growth through renewed
+    patient outreach, strengthening internal sales enablement, and improving
+    conversion through a refreshed, more engaging landing page.
+  initiatives:
+    - title: "Relaunch Monthly Email Campaigns"
+      body: "Since Q1 traffic and sign-ups was lower than previous quarters in the last year, we need to focus on TOF exposure going into 2026. Reinitiate the monthly email outreach inviting patients with open cases to connect with a mentor."
+    - title: "Continue Sales Enablement Education & Awareness"
+      body: "Continue the internal education and awareness across the sales organization to ensure consistent understanding, positioning, and utilization of the PatientPartner program in the field. Analytics are showing an increase in brochure use and QR scans."
+    - title: "Refresh the Landing Page Design"
+      body: "Redesign the ReActiv8 landing page with a more modern, engaging layout to increase visibility, improve conversion rates, and sustain momentum from recent program growth."
+
+contact:
+  name: "{{contact.name}}"
+  title: "{{contact.title}}"
+  phone: "{{contact.phone}}"
+  email: "{{contact.email}}"

@@ -1,0 +1,135 @@
+# XCOPRI Q1 2026 — sample data extracted from the source PDF.
+# Validates schema works for clients with NO ROI section + NO Notable Stats page (5-section variant).
+
+client:
+  name: "XCOPRI"
+  logo_url: ""
+  primary_color: ""
+
+report:
+  quarter_label: "Q1 2026"
+  region_suffix: ""
+  date_range: "January 1 - March 31, 2026"
+
+# Toggles which sections to render. XCOPRI skips Notable Stats + ROI block.
+sections:
+  notable_stats: false
+  roi: false
+
+metrics:
+  quarter:
+    sign_ups:          { count: 24, pct: null }
+    convos_initiated:  { count: 15, pct: 63 }
+    convos_completed:  { count: 13, pct: 87 }
+    surveys_completed: { count: 9, pct: 69 }
+    ready_next:        { count: 8, pct: 89 }
+  all_time:
+    sign_ups:          { count: 428, pct: null }
+    convos_initiated:  { count: 258, pct: 60 }
+    convos_completed:  { count: 169, pct: 66 }
+    surveys_completed: { count: 93, pct: 55 }
+    ready_next:        { count: 88, pct: 95 }
+
+  mom:
+    - month_name: January
+      sign_ups:          { count: 7, pct: null }
+      convos_initiated:  { count: 5, pct: 90 }      # report shows October — likely a typo in source PDF, kept as displayed
+      convos_completed:  { count: 4, pct: 78 }
+      surveys_completed: { count: 3, pct: 71 }
+      ready_next:        { count: 2, pct: 100 }
+    - month_name: February
+      sign_ups:          { count: 7, pct: null }
+      convos_initiated:  { count: 4, pct: 57 }
+      convos_completed:  { count: 4, pct: 100 }
+      surveys_completed: { count: 3, pct: 75 }
+      ready_next:        { count: 3, pct: 100 }
+    - month_name: March
+      sign_ups:          { count: 10, pct: null }
+      convos_initiated:  { count: 6, pct: 60 }
+      convos_completed:  { count: 5, pct: 83 }
+      surveys_completed: { count: 3, pct: 60 }
+      ready_next:        { count: 3, pct: 100 }
+
+  recap:
+    - quarter_label: "Q1 2025"
+      sign_ups: { count: 70 }
+      convos_initiated:  { count: 42, pct: 60 }
+      convos_completed:  { count: 29, pct: 69 }
+      surveys_completed: { count: 18, pct: 62 }
+      ready_next:        { count: 18, pct: 100 }
+    - quarter_label: "Q2 2025"
+      sign_ups: { count: 55 }
+      convos_initiated:  { count: 27, pct: 49 }
+      convos_completed:  { count: 21, pct: 78 }
+      surveys_completed: { count: 18, pct: 86 }
+      ready_next:        { count: 17, pct: 94 }
+    - quarter_label: "Q3 2025"
+      sign_ups: { count: 31 }
+      convos_initiated:  { count: 15, pct: 48 }
+      convos_completed:  { count: 10, pct: 67 }
+      surveys_completed: { count: 8, pct: 80 }
+      ready_next:        { count: 8, pct: 100 }
+    - quarter_label: "Q4 2025"
+      sign_ups: { count: 17 }
+      convos_initiated:  { count: 12, pct: 71 }
+      convos_completed:  { count: 9, pct: 75 }
+      surveys_completed: { count: 7, pct: 78 }
+      ready_next:        { count: 6, pct: 86 }
+    - quarter_label: "Q1 2026"
+      sign_ups: { count: 24 }
+      convos_initiated:  { count: 15, pct: 63 }
+      convos_completed:  { count: 13, pct: 87 }
+      surveys_completed: { count: 9, pct: 69 }
+      ready_next:        { count: 8, pct: 89 }
+
+# notable: omitted — XCOPRI report has no Notable Stats page
+
+geographic:
+  total_states: 13
+  signups_by_state:
+    AL: 4, AR: 1, AZ: 1, FL: 3, IL: 2, MA: 1, MI: 2, MN: 1, NY: 1, OH: 1,
+    OK: 1, RI: 1, TX: 3, VT: 3
+
+# roi: omitted — XCOPRI has no ROI section
+
+performance_summary:
+  body: |
+    After we put the PatientPartner widget back on the XCOPRI website in late January, sign-ups
+    picked back up. We had 24 new sign-ups this quarter, up 41% from last quarter, and the people
+    who signed up actually followed through. 87% of started conversations got completed, the best
+    rate we've seen in over a year.
+
+    One big change this quarter: most of our sign-ups were patients, not caregivers. Patients made
+    up 79% of sign-ups, compared to a 50/50 patient/caregiver split last quarter. This is most likely
+    because the widget is on the XCOPRI website, which is where patients tend to spend their time.
+    Most of these patients (62%) are already taking XCOPRI, and almost half of them are in their
+    first three months of treatment, which is when support matters most. The smaller group of
+    non-users who signed up is also promising: every single one of them is either considering
+    switching to XCOPRI or open to it.
+
+    The bottom line: 78% of people who spoke with a mentor said they plan to start or continue
+    taking XCOPRI. That's the clearest sign the program is working, the widget is bringing in the
+    right kinds of patients, and the mentor conversations are helping them stay on or move toward
+    treatment. Keeping the widget on the site and growing from here is the most important thing
+    we can do heading into Q2.
+
+    In short: the widget is back, sign-ups are up 41%, conversations are converting better than
+    ever, and most mentees leave planning to start or stay on XCOPRI — the program is growing
+    again, and keeping the widget live is what's driving it.
+  quotes: []
+
+next_steps:
+  intro: ""                               # XCOPRI report had no separate intro — initiatives stand alone
+  initiatives:
+    - title: "Implement Conversion Event Tracking"
+      body: "Configure GA4 key events for the website widget so its contribution to the funnel can be measured directly in future reporting cycles. Without proper tracking, the widget's impact remains visible only at the program level, not at the channel level."
+    - title: "Scale and Optimize Top-of-Funnel Channels"
+      body: "Build on the early success of the reintroduced website widget by investing further in the channels that drive engaged traffic — direct, organic search, QR codes, and xcopri.com referral all grew meaningfully this quarter. Reassess paid social spend, particularly TikTok, where engagement metrics indicate audience-experience misalignment."
+    - title: "Distribute New Mentee Flyers"
+      body: "Roll out the updated mentee flyers across key patient touchpoints, including HCP offices, patient advocacy partners, and ambassador events, to drive awareness and sign-ups beyond the website widget. Coordinate with the brand and field teams to ensure consistent placement and timing, and track flyer-driven sign-ups through unique QR codes to measure performance by channel."
+
+contact:
+  name: "{{contact.name}}"
+  title: "{{contact.title}}"
+  phone: "{{contact.phone}}"
+  email: "{{contact.email}}"

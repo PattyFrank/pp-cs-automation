@@ -1,0 +1,127 @@
+# PatientPartner Client Onboarding Intake
+# ─────────────────────────────────────────────────────────────────────
+# This file is the single source of truth for one client onboarding.
+# Lidia fills this out after the kickoff call. Every skill reads from
+# it. If a skill needs something that isn't here, it will ask for that
+# specific detail interactively — Ann never re-enters the same info.
+#
+# Copy this file to: client-onboarding/{client-slug}/intake.yaml
+# Then fill in the values below. Anything left as a placeholder will
+# trigger an interactive prompt when a skill runs.
+# ─────────────────────────────────────────────────────────────────────
+
+# === CLIENT IDENTITY ===
+client:
+  name: ""                    # REQUIRED — e.g., "Sanofi"
+  slug: ""                    # REQUIRED — kebab-case folder name, e.g., "sanofi-dupixent"
+  legal_name: ""              # Full legal name for compliance footers (e.g., "Sanofi-Aventis U.S. LLC")
+  logo_url: ""                # REQUIRED — URL or local path to logo asset
+  logo_dark_url: ""           # Optional — dark-background variant
+  website: ""                 # Client's main brand site
+
+# === PRODUCT / THERAPY ===
+product:
+  brand_name: ""              # REQUIRED — the drug or device brand (e.g., "Dupixent")
+  generic_name: ""            # Generic / molecule name (e.g., "dupilumab")
+  condition: ""               # REQUIRED — e.g., "atopic dermatitis"
+  therapy_area: ""            # REQUIRED — e.g., "dermatology"
+  regulatory_class: ""        # REQUIRED — one of: Rx | OTC | device | trial
+  approved_indications: []    # List of FDA-approved uses if Rx
+  age_range: ""               # e.g., "adults and children 6+"
+
+# === BRAND DESIGN ===
+brand:
+  colors:
+    primary: ""               # REQUIRED — hex (e.g., "#0072CE")
+    secondary: ""             # hex
+    accent: ""                # hex (optional)
+    text: ""                  # hex (optional, defaults to #1A2F48)
+    background: ""            # hex (optional, defaults to #FFFFFF)
+  fonts:
+    headings: ""              # e.g., "Avenir Next" or "system-default"
+    body: ""                  # e.g., "Open Sans" or "system-default"
+  logo_placement: ""          # e.g., "top-left, never below 24px height"
+  cobranding_rules: |
+    # Free-text notes: any client-specific co-branding restrictions
+    # (e.g., "Sanofi logo must always lead PatientPartner logo by 32px,
+    # vertical divider between, never overlap")
+
+# === VOICE & MESSAGING ===
+voice:
+  client_voice_override: ""   # Optional — describe deviation from PP voice
+  tone_notes: ""              # e.g., "more formal than usual, MLR-sensitive"
+  banned_phrases: []          # Phrases the client has said never to use
+  required_phrases: []        # Phrases that must appear (e.g., "talk to your doctor")
+  required_disclaimers: []    # Block of legal text that must appear verbatim
+
+# === COMPLIANCE ===
+compliance:
+  mlr_required: true          # Med-Legal-Regulatory review required?
+  isi_text: |
+    # Important Safety Information block — paste verbatim from client
+    # PI / labeling. Required on all patient-facing materials for Rx.
+  pv_email: ""                # Pharmacovigilance / adverse event reporting email
+  pv_phone: ""                # PV reporting phone
+  copyright_year: 2026
+  job_code: ""                # Client's internal MLR job code (e.g., "MAT-US-2401234")
+
+# === AUDIENCE ===
+audience:
+  primary_persona: ""         # e.g., "newly-diagnosed adult, 30-55, female-skewed"
+  excluded_personas: []       # Who NOT to target (e.g., "pediatric")
+  pain_points: []             # Top 3-5 patient pain points (from kickoff)
+  decision_drivers: []        # What makes them start/stay on therapy
+  language: ""                # e.g., "English-only" or "English + Spanish"
+
+# === PROGRAM SPECIFICS ===
+program:
+  name: ""                    # e.g., "Dupixent MyWay Mentor Program"
+  launch_target_date: ""      # YYYY-MM-DD — drives urgency framing
+  duration_months: 12         # How long the program runs
+  mentor_compensation: ""     # e.g., "$50/conversation"
+  expected_mentor_count: 0    # How many mentors needed
+  expected_mentee_count: 0    # Annual target
+
+# === DELIVERABLE FLAGS ===
+# Toggle which deliverables are needed for this client. Pip uses these
+# to know which skills to run when /pip onboard is triggered.
+deliverables:
+  mentor_recruitment_email: true
+  rep_email: true
+  mentee_questionnaire: true
+  mentor_questionnaire: true
+  post_convo_survey: true
+  mentee_consent_form: true
+  mentor_consent_form: true
+  reportable_events_form: true
+  mentor_recruitment_one_pager: true
+  mentee_landing_page: true
+  mentor_landing_page: true
+  signup_form: true
+  website_integration_assets: true
+  email_mockup: false         # Optional — mockup only, not always needed
+  patient_postcard: false     # Print — only if client opted in
+  print_ready_flyer: false    # Print — only if client opted in
+  mentor_training_module: true
+  lms_mockup: false
+  typeform_logic_workflow: true
+  qualtrics_url_params: false
+  dev_handoff: true
+  live_version_qa: true
+
+# === ADD-ONS / EXTRAS ===
+extras:
+  additional_languages: []    # e.g., ["es", "fr-CA"]
+  regional_variants: []       # e.g., ["us-only", "us-and-pr"]
+  custom_callouts: []         # Any one-off client requests
+  notes: |
+    # Free-text catch-all for anything that doesn't fit above.
+
+# === HANDOFF METADATA ===
+meta:
+  intake_completed_by: ""     # e.g., "Lidia"
+  intake_completed_date: ""   # YYYY-MM-DD
+  kickoff_call_date: ""       # YYYY-MM-DD
+  primary_client_contact: ""  # Name + email
+  drive_folder_url: ""        # Where final assets get uploaded
+  status: "intake-complete"   # intake-complete | in-build | in-review | shipped

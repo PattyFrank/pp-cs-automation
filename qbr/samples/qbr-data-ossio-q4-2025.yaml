@@ -1,0 +1,164 @@
+# OSSIO Q4 2025 Performance Report — sample data extracted from the source PDF.
+# Validates the schema works for clients who use the "Confirmed Consultations" ROI format.
+
+client:
+  name: "OSSIO"
+  logo_url: ""               # to be supplied
+  primary_color: ""          # optional brand override
+
+report:
+  quarter_label: "Q4 2025"
+  region_suffix: ""          # OSSIO has no regional suffix
+  date_range: "October 1 - December 31, 2025"
+
+metrics:
+  quarter:
+    sign_ups:          { count: 50, pct: null }
+    convos_initiated:  { count: 27, pct: 54 }
+    convos_completed:  { count: 17, pct: 63 }
+    surveys_completed: { count: 12, pct: 71 }
+    ready_next:        { count: 11, pct: 92 }
+  all_time:
+    sign_ups:          { count: 368, pct: null }
+    convos_initiated:  { count: 194, pct: 53 }
+    convos_completed:  { count: 115, pct: 59 }
+    surveys_completed: { count: 74, pct: 64 }
+    ready_next:        { count: 62, pct: 84 }
+
+  mom:
+    - month_name: October
+      sign_ups:          { count: 18, pct: null }
+      convos_initiated:  { count: 10, pct: 56 }
+      convos_completed:  { count: 6, pct: 60 }
+      surveys_completed: { count: 5, pct: 83 }
+      ready_next:        { count: 5, pct: 100 }
+    - month_name: November
+      sign_ups:          { count: 15, pct: null }
+      convos_initiated:  { count: 7, pct: 47 }
+      convos_completed:  { count: 5, pct: 71 }
+      surveys_completed: { count: 3, pct: 60 }
+      ready_next:        { count: 3, pct: 100 }
+    - month_name: December
+      sign_ups:          { count: 17, pct: null }
+      convos_initiated:  { count: 10, pct: 59 }
+      convos_completed:  { count: 6, pct: 60 }
+      surveys_completed: { count: 4, pct: 67 }
+      ready_next:        { count: 3, pct: 75 }
+
+  recap:
+    - quarter_label: "Q4 2024"
+      sign_ups: { count: 15 }
+      convos_initiated:  { count: 6, pct: 40 }
+      convos_completed:  { count: 2, pct: 33 }
+      surveys_completed: { count: 1, pct: 50 }
+      ready_next:        { count: 1, pct: 100 }
+    - quarter_label: "Q1 2025"
+      sign_ups: { count: 120 }
+      convos_initiated:  { count: 60, pct: 50 }
+      convos_completed:  { count: 29, pct: 48 }
+      surveys_completed: { count: 13, pct: 45 }
+      ready_next:        { count: 12, pct: 92 }
+    - quarter_label: "Q2 2025"
+      sign_ups: { count: 80 }
+      convos_initiated:  { count: 41, pct: 51 }
+      convos_completed:  { count: 18, pct: 44 }
+      surveys_completed: { count: 16, pct: 89 }
+      ready_next:        { count: 14, pct: 88 }
+    - quarter_label: "Q3 2025"
+      sign_ups: { count: 87 }
+      convos_initiated:  { count: 46, pct: 53 }
+      convos_completed:  { count: 37, pct: 80 }
+      surveys_completed: { count: 27, pct: 73 }
+      ready_next:        { count: 21, pct: 78 }
+    - quarter_label: "Q4 2025"
+      sign_ups: { count: 50 }
+      convos_initiated:  { count: 27, pct: 54 }
+      convos_completed:  { count: 17, pct: 63 }
+      surveys_completed: { count: 12, pct: 71 }
+      ready_next:        { count: 11, pct: 92 }
+
+notable:
+  general:
+    landing_page_conversion_pct: 3.6
+    ready_next_pct: 92
+  signups:
+    looking_for_doctor_pct: 36
+    from_widget_pct: 89
+    completed_post_survey_pct: 71
+  feedback:
+    - pct: 75
+      description: "of mentees indicated they 'Agree' or 'Strongly Agree' that they would recommend the mentor program to others"
+    - pct: 90
+      description: "of mentees said they felt more connected to others with the condition"
+  mentor:
+    active_count: 5
+    total_messages_all_time: 1261
+    quarter_messages: 89
+    satisfaction_rating: 4.4
+
+geographic:
+  total_states: 27
+  signups_by_state:
+    AZ: 1, CA: 7, FL: 4, GA: 1, IA: 1, IL: 1, IN: 3, KS: 1, LA: 4, ME: 1,
+    MI: 1, MO: 2, NC: 3, NE: 1, NV: 1, NH: 1, NJ: 1, NY: 1, OH: 2, OK: 1,
+    PA: 3, SC: 1, SD: 1, TN: 2, TX: 3, VT: 1, WA: 1
+
+roi:
+  format: confirmed_consults              # OSSIO uses this format
+  quarter:
+    confirmed_consults: 2
+    estimated_revenue: 6000
+    note: "Potentially a higher number. Need to cross check with client."
+  all_time:
+    confirmed_consults: 54
+    estimated_revenue: 162000
+
+performance_summary:
+  body: |
+    During Q4, the OSSIO Mentor Program continued to demonstrate strong effectiveness in
+    moving patients toward action, with clear gains in readiness and engagement despite
+    lower overall sign-up volume.
+
+    Patient readiness for the next step increased from 78% to 92%, highlighting the program's
+    growing efficacy in supporting high-intent patients who are prepared to move forward with
+    a consultation and procedure. This improvement reflects stronger mentor conversations,
+    more qualified participants, and continued optimization of the patient journey.
+
+    While overall sign-ups declined in Q4, this shift is expected and aligned with previously
+    identified top-of-funnel constraints. These challenges have already been addressed, with
+    active efforts underway across paid ads, increased HCP involvement, and broader channel
+    exposure to rebuild volume. Importantly, internal funnel performance remains steady
+    month over month, with a notable increase in the proportion of mentees who are ready for
+    the next step — reinforcing that conversion efficiency remains strong.
+
+    Patient sentiment and program impact remain highly positive. 75% of mentees indicated
+    they Agree or Strongly Agree that they would recommend the mentor program to others.
+    90% of mentees reported feeling more connected to others with the condition after speaking
+    with a mentor.
+
+    In addition to these engagement outcomes, the report reflects that 54 patient consults
+    have been booked after speaking with a mentor. This number is likely conservative, as a
+    full end-of-year comparison across reporting sources has not yet been completed,
+    suggesting additional conversions may not yet be captured.
+
+    Together, these results reinforce the program's role in building trust, reducing hesitation,
+    and driving meaningful patient action.
+  quotes: []                              # OSSIO Q4 had no anonymous quotes block
+
+next_steps:
+  intro: |
+    As we move into the next quarter, the immediate focus is on finalizing the upcoming
+    contract to ensure continuity and momentum as new growth initiatives roll out.
+  initiatives:
+    - title: "Launch new mentor testimonial ads"
+      body: "Expand mentor supply and support anticipated increases in patient volume."
+    - title: "Rebuild top-of-funnel exposure"
+      body: "Take a more collaborative approach across paid media, HCP engagement, and OSSIO-led initiatives."
+    - title: "Maintain strong internal funnel performance"
+      body: "Continue emphasis on readiness, engagement quality, and patient follow-through."
+
+contact:
+  name: "{{contact.name}}"
+  title: "{{contact.title}}"
+  phone: "{{contact.phone}}"
+  email: "{{contact.email}}"
